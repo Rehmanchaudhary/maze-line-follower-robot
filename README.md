@@ -3,7 +3,7 @@
 Autonomous robot that navigates a maze using a left-hand wall-following algorithm.
 
 ## Demo
-![demo](maze_line_follower.jpeg)
+![demo](mazeline_follower.jpeg)
 
 ## Hardware Used
 - Arduino Nano V3
